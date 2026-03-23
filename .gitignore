@@ -1,0 +1,64 @@
+# -----------------------------
+# WORDPRESS CORE
+# -----------------------------
+/wp-admin/
+/wp-includes/
+
+# Root WP files
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# -----------------------------
+# WP CONTENT (IGNORE EVERYTHING EXCEPT THEME)
+# -----------------------------
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/themes/wonderland-custom/
+
+# -----------------------------
+# IGNORE OTHER THEMES
+# -----------------------------
+/wp-content/themes/*
+!/wp-content/themes/wonderland-custom/
+
+# -----------------------------
+# PLUGINS (ACF, etc.)
+# -----------------------------
+/wp-content/plugins/
+
+# -----------------------------
+# UPLOADS (MEDIA)
+# -----------------------------
+/wp-content/uploads/
+
+# -----------------------------
+# CACHE
+# -----------------------------
+/wp-content/cache/
+
+# -----------------------------
+# ENV FILES
+# -----------------------------
+wp-config.php
+.env
+
+# -----------------------------
+# NODE / BUILD (if any)
+# -----------------------------
+node_modules/
+dist/
+build/
+
+# -----------------------------
+# OS FILES
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# LOGS
+# -----------------------------
+*.log
